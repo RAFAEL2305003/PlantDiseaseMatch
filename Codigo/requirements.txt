@@ -1,0 +1,17 @@
+numpy
+torch
+torchvision
+torchaudio
+torchmetrics
+torchsummary
+scikit-learn
+imbalanced-learn
+matplotlib
+seaborn
+kagglehub
+opencv-python
+ipykernel
+tqdm
+gdown
+flask
+waitress

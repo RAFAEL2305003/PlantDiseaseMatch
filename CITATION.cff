@@ -1,0 +1,28 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: Plant Disease Match
+authors:
+- family-names: Moreira Lopes
+  given-names: Camila
+- family-names: Campos Silva Dal' Maria
+  given-names: Fernando
+- family-names: Rodrigues Oliveira
+  given-names: Rafael
+- family-names: Oliveira Silva
+  given-names: Yuri
+- name-suffix: Professor
+  affiliation: PUC Minas
+  family-names: Manso Correa Machado
+  given-names: Alexei
+- name-suffix: Professor
+  affiliation: PUC Minas
+  family-names: Cota de Freitas
+  given-names: Henrique
+keywords:
+- Plant Disease
+- Machine Learning
+- Image Classification
+repository-code: https://github.com/ICEI-PUC-Minas-CC-TI/plmg-cc-ti6-2025-1-g04-plant_disease_match
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2025-04-03

@@ -1,0 +1,16 @@
+
+Final results K-fold cross-validation train:
+==================================================
+Validation Loss: 0.5499 ± 0.2470
+Validation Accuracy: 0.9071 ± 0.0424
+Validation F1: 0.8943 ± 0.0648
+Validation Recall: 0.9071 ± 0.0424
+Validation Precision: 0.8978 ± 0.0598
+
+Final results K-fold cross-validation tests:
+==================================================
+Test Loss: 0.4401 ± 0.1016
+Test Accuracy: 0.9241 ± 0.0141
+Test F1: 0.9158 ± 0.0254
+Test Recall: 0.9241 ± 0.0141
+Test Precision: 0.9158 ± 0.0322
